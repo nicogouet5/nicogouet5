@@ -119,8 +119,7 @@ A logistics decision-support prototype combining deterministic rules with human 
 
 ### `05 /` &nbsp; WORKING WITH AI
 
-![ChatGPT](https://img.shields.io/badge/CHATGPT-17131e?style=flat-square&logo=openai&logoColor=c6a5ee)
-![Codex](https://img.shields.io/badge/CODEX-17131e?style=flat-square&logo=openai&logoColor=c6a5ee)
+<img src="https://raw.githubusercontent.com/imMamdouhaboammar/vibe-svgs/main/svgs/logos/codex-color.svg" alt="Codex logo" width="20" height="20" /> ![Codex](https://img.shields.io/badge/CODEX-17131e?style=flat-square)
 ![Claude](https://img.shields.io/badge/CLAUDE-17131e?style=flat-square&logo=claude&logoColor=c6a5ee)
 ![Gemini](https://img.shields.io/badge/GEMINI-17131e?style=flat-square&logo=googlegemini&logoColor=c6a5ee)
 
