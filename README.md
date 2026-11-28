@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./assets/seraphim-banner.svg" alt="Nicolás Inostrosa — AI, Data and Product. Terminal-inspired Seraphim banner." width="100%" />
+<img src="./assets/github-banner.jpg" alt="Nicolás Inostrosa — AI, Data and Product. ASCII mountains, eclipse and Seraphim banner." width="100%" />
 
 <br/>
+
+# NICOLÁS INOSTROSA
 
 **Building at the intersection of business and technology.**
 
