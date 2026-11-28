@@ -18,7 +18,7 @@
 
 ### `01 /` &nbsp; THE PERSON BEHIND THE TERMINAL
 
-I’m Nicolás, a business and technology enthusiast interested in how **AI, data and product thinking** can turn complex questions into useful experiences. I enjoy moving from research and analysis to prototypes: learning, testing and building along the way.
+I’m Nicolás, working at the intersection of **business, AI, data and product**. I bring a strategic business perspective to exploring ideas, learning new technologies and building useful digital experiences—from early questions to working prototypes.
 
 ```text
 $ whoami
@@ -36,7 +36,8 @@ $ whoami
 
 `[ AI ]` &nbsp; Exploring applied AI, agents and responsible automation.  
 `[ DATA ]` &nbsp; Finding patterns and making insights easier to understand.  
-`[ PRODUCT ]` &nbsp; Turning ideas into prototypes shaped around real needs.
+`[ PRODUCT ]` &nbsp; Turning ideas into prototypes shaped around real needs.  
+`[ LEADERSHIP & STRATEGY ]` &nbsp; Connecting people, product decisions and a strategic business perspective.
 
 <br/>
 
@@ -91,16 +92,24 @@ A logistics decision-support prototype combining deterministic rules with human 
 
 <div align="center">
 
-`┌─ LANGUAGES & DATA ─────────────────────┐`
+`┌─ DATA & CLOUD ──────────────────────────┐`
 
 ![Python](https://img.shields.io/badge/PYTHON-17131e?style=flat-square&logo=python&logoColor=c6a5ee)
 ![SQL](https://img.shields.io/badge/SQL-17131e?style=flat-square&logo=postgresql&logoColor=c6a5ee)
 ![Power BI](https://img.shields.io/badge/POWER_BI-17131e?style=flat-square&logo=powerbi&logoColor=c6a5ee)
+![Google Cloud](https://img.shields.io/badge/GOOGLE_CLOUD-17131e?style=flat-square&logo=googlecloud&logoColor=c6a5ee)
+
+`├─ WEB & SOFTWARE ───────────────────────┤`
+
+![HTML](https://img.shields.io/badge/HTML5-17131e?style=flat-square&logo=html5&logoColor=c6a5ee)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-17131e?style=flat-square&logo=javascript&logoColor=c6a5ee)
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-17131e?style=flat-square&logo=typescript&logoColor=c6a5ee)
-
-`└─ BUILD & DESIGN ───────────────────────┘`
-
 ![React](https://img.shields.io/badge/REACT-17131e?style=flat-square&logo=react&logoColor=c6a5ee)
+![Tailwind CSS](https://img.shields.io/badge/TAILWIND_CSS-17131e?style=flat-square&logo=tailwindcss&logoColor=c6a5ee)
+![Node.js](https://img.shields.io/badge/NODE.JS-17131e?style=flat-square&logo=nodedotjs&logoColor=c6a5ee)
+
+`└─ BUILD & DESIGN ────────────────────────┘`
+
 ![Git](https://img.shields.io/badge/GIT-17131e?style=flat-square&logo=git&logoColor=c6a5ee)
 ![Figma](https://img.shields.io/badge/FIGMA-17131e?style=flat-square&logo=figma&logoColor=c6a5ee)
 
@@ -112,8 +121,10 @@ A logistics decision-support prototype combining deterministic rules with human 
 
 ![ChatGPT](https://img.shields.io/badge/CHATGPT-17131e?style=flat-square&logo=openai&logoColor=c6a5ee)
 ![Codex](https://img.shields.io/badge/CODEX-17131e?style=flat-square&logo=openai&logoColor=c6a5ee)
+![Claude](https://img.shields.io/badge/CLAUDE-17131e?style=flat-square&logo=claude&logoColor=c6a5ee)
+![Gemini](https://img.shields.io/badge/GEMINI-17131e?style=flat-square&logo=googlegemini&logoColor=c6a5ee)
 
-I use AI as a working partner across research, analysis and building: framing questions, exploring ideas, developing prototypes and refining code and content. I review outputs against the available evidence and iterate with clear constraints and human judgment.
+I work with different **LLMs and agent harnesses**, including GPT, Claude, Gemini and Codex, to learn while developing products and software. I use them to explore ideas, research, analyze information, build prototypes and refine code. I guide the work with clear context and constraints, review outputs against available evidence, and iterate using human judgment.
 
 `[ FRAME ]` → `[ EXPLORE ]` → `[ BUILD ]` → `[ REVIEW ]` → `[ ITERATE ]`
 
