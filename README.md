@@ -125,7 +125,9 @@ A logistics decision-support prototype combining deterministic rules with human 
 
 I work with different **LLMs and agent harnesses**, including GPT, Claude, Gemini and Codex, to learn while developing products and software. I use them to explore ideas, research, analyze information, build prototypes and refine code. I guide the work with clear context and constraints, review outputs against available evidence, and iterate using human judgment.
 
-`[ FRAME ]` → `[ EXPLORE ]` → `[ BUILD ]` → `[ REVIEW ]` → `[ ITERATE ]`
+`[ DISCOVER ]` → `[ USER STORIES ]` → `[ PRIORITIZE ]` → `[ BUILD ]` → `[ VALIDATE & ITERATE ]`
+
+<sub>From user needs to prioritized stories and acceptance criteria, then implementation, feedback and iteration.</sub>
 
 <br/>
 
