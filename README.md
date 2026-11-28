@@ -95,6 +95,7 @@ A logistics decision-support prototype combining deterministic rules with human 
 
 ![Python](https://img.shields.io/badge/PYTHON-17131e?style=flat-square&logo=python&logoColor=c6a5ee)
 ![SQL](https://img.shields.io/badge/SQL-17131e?style=flat-square&logo=postgresql&logoColor=c6a5ee)
+![Power BI](https://img.shields.io/badge/POWER_BI-17131e?style=flat-square&logo=powerbi&logoColor=c6a5ee)
 ![TypeScript](https://img.shields.io/badge/TYPESCRIPT-17131e?style=flat-square&logo=typescript&logoColor=c6a5ee)
 
 `└─ BUILD & DESIGN ───────────────────────┘`
@@ -107,7 +108,18 @@ A logistics decision-support prototype combining deterministic rules with human 
 
 <br/>
 
-### `05 /` &nbsp; BUILD LOG
+### `05 /` &nbsp; WORKING WITH AI
+
+![ChatGPT](https://img.shields.io/badge/CHATGPT-17131e?style=flat-square&logo=openai&logoColor=c6a5ee)
+![Codex](https://img.shields.io/badge/CODEX-17131e?style=flat-square&logo=openai&logoColor=c6a5ee)
+
+I use AI as a working partner across research, analysis and building: framing questions, exploring ideas, developing prototypes and refining code and content. I review outputs against the available evidence and iterate with clear constraints and human judgment.
+
+`[ FRAME ]` → `[ EXPLORE ]` → `[ BUILD ]` → `[ REVIEW ]` → `[ ITERATE ]`
+
+<br/>
+
+### `06 /` &nbsp; BUILD LOG
 
 A daily snapshot of my public commits across the four selected repositories. The count covers these projects only.
 
