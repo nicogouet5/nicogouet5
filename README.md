@@ -1,16 +1,67 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**nicogouet5/nicogouet5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+             .       *       .
+         .       /\       .
+              . /  \ .
+        *      / /\ \      *
+              /_/  \_\
+        S E R A P H I M
+     .   AI / DATA / PRODUCT   .
+```
 
-Here are some ideas to get you started:
+# NICOLÁS INOSTROSA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`AI` · `DATA` · `PRODUCT`
+
+*Building useful products at the intersection of business and technology.*
+
+Santiago, Chile
+
+</div>
+
+<!-- Original terminal interpretation; the Seraphim reference artwork was unavailable. -->
+
+## `01 / ABOUT`
+
+Business Engineering graduate focused on AI-enabled products, analytics, and practical automation. I enjoy turning ambiguous problems into clear product experiences, useful data tools, and working prototypes.
+
+```text
+$ whoami
+> Business Engineering @ UDD
+> MSc in Business Technology
+> Former Data Analytics Intern @ Walmart
+> Incoming Product Analyst Intern @ Principal
+> OpenAI DevDay Exchange Community Hackathon — Top 5
+```
+
+## `02 / FOCUS`
+
+`AI product strategy` · `Data analytics` · `Product discovery` · `Applied AI` · `Prototyping` · `Responsible automation`
+
+## `03 / SELECTED WORK`
+
+| Project | What it explores |
+|---|---|
+| [DinoLike: Reino Jurásico](https://github.com/nicogouet5/roguelike-fantasy-2d) | An isometric action roguelite built with Phaser and TypeScript, with data-driven content and procedural audio. |
+| [Data-Kahoo](https://github.com/nicogouet5/Data-Kahoo) | An interactive data-visualization learning experience that turns chart literacy into a hands-on game. |
+| [Color-Play](https://github.com/nicogouet5/Color-Play) | A retail discovery kiosk concept exploring color preferences, wayfinding, and privacy-aware prototyping. |
+| [Agyx](https://github.com/nicogouet5/Agyx-Site-) | A logistics decision-support prototype with deterministic rules and human review. |
+
+## `04 / TOOLKIT`
+
+`Python` · `SQL` · `TypeScript` · `React` · `Git` · `Figma` · `LLM APIs`
+
+## `05 / ACTIVITY`
+
+Contribution snapshots are generated from GitHub's public commit API for the repositories listed above. The report labels its date range and generation time; it does not claim to reproduce GitHub's private or organization contribution totals.
+
+<!-- ACTIVITY:START -->
+_Activity report will appear after the workflow's first successful run._
+<!-- ACTIVITY:END -->
+
+<div align="center">
+
+`EOF // Always building. Always learning.`
+
+</div>
