@@ -57,7 +57,16 @@ $ whoami
 Contribution snapshots are generated from GitHub's public commit API for the repositories listed above. The report labels its date range and generation time; it does not claim to reproduce GitHub's private or organization contribution totals.
 
 <!-- ACTIVITY:START -->
-_Activity report will appear after the workflow's first successful run._
+**Public commits authored by @nicogouet5: 72 in the last 365 days** (through 2026-11-28 UTC).
+
+| Repository | Public commits |
+|---|---:|
+| [roguelike-fantasy-2d](https://github.com/nicogouet5/roguelike-fantasy-2d) | 19 |
+| [Data-Kahoo](https://github.com/nicogouet5/Data-Kahoo) | 7 |
+| [Color-Play](https://github.com/nicogouet5/Color-Play) | 18 |
+| [Agyx-Site-](https://github.com/nicogouet5/Agyx-Site-) | 28 |
+
+_Generated 2026-11-28 03:15 UTC from GitHub's public commits API._
 <!-- ACTIVITY:END -->
 
 <div align="center">
