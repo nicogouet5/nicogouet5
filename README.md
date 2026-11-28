@@ -24,7 +24,7 @@ I work at the intersection of **business, data and technology**, turning complex
 ```text
 $ whoami
 
-  education  →  Business Engineering @ UDD
+  education  →  Business Administration at Universidad del Desarrollo
   graduate   →  MSc in Business Technology
   experience →  Former Data Analytics Intern @ Walmart
   next       →  Incoming Product Analyst Intern @ Principal
