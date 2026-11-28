@@ -6,22 +6,19 @@
 
 # NICOLÁS INOSTROSA
 
-**Building at the intersection of business and technology.**
+**Turning questions into insights, and insights into things people can use.**
 
 `AI PRODUCTS` &nbsp; · &nbsp; `DATA ANALYTICS` &nbsp; · &nbsp; `PRODUCT STRATEGY`
 
-![Location](https://img.shields.io/badge/BASED_IN-SANTIAGO%2C_CL-27212f?style=flat-square&labelColor=0d0b12&color=6f4b98)
-![Focus](https://img.shields.io/badge/FOCUS-AI_%2F_DATA_%2F_PRODUCT-27212f?style=flat-square&labelColor=0d0b12&color=6f4b98)
+`[ SANTIAGO, CHILE ]` &nbsp; `//` &nbsp; `[ OPEN TO BUILDING ]`
 
 </div>
 
 <br/>
 
-### `01` &nbsp; ABOUT ME
+### `01 /` &nbsp; THE PERSON BEHIND THE TERMINAL
 
-<img align="right" width="120" src="https://img.shields.io/badge/STATUS-BUILDING-7650a5?style=for-the-badge&labelColor=16111c" alt="Status: building" />
-
-I work at the intersection of **business, data and technology**, turning complex problems into products, useful insights and working prototypes. My interests span applied AI, product discovery and intelligent automation.
+I’m Nicolás, a business and technology enthusiast interested in how **AI, data and product thinking** can turn complex questions into useful experiences. I enjoy moving from research and analysis to prototypes: learning, testing and building along the way.
 
 ```text
 $ whoami
@@ -33,17 +30,17 @@ $ whoami
   milestone  →  OpenAI DevDay Exchange Community Hackathon · Top 5
 ```
 
-<br clear="right"/>
 
-### `02` &nbsp; WHAT I EXPLORE
 
-**01 / AI** &nbsp; Applied AI, agents and responsible automation  
-**02 / DATA** &nbsp; Analytics, visual storytelling and decision support  
-**03 / PRODUCT** &nbsp; Discovery, prototyping and user-centered experiences
+### `02 /` &nbsp; AREAS OF EXPLORATION
+
+`[ AI ]` &nbsp; Exploring applied AI, agents and responsible automation.  
+`[ DATA ]` &nbsp; Finding patterns and making insights easier to understand.  
+`[ PRODUCT ]` &nbsp; Turning ideas into prototypes shaped around real needs.
 
 <br/>
 
-### `03` &nbsp; SELECTED WORK
+### `03 /` &nbsp; SELECTED WORK
 
 <table>
 <tr>
@@ -90,20 +87,29 @@ A logistics decision-support prototype combining deterministic rules with human 
 
 <br/>
 
-### `04` &nbsp; TOOLKIT
+### `04 /` &nbsp; TOOLKIT
 
-![Python](https://img.shields.io/badge/Python-191520?style=for-the-badge&logo=python&logoColor=B990E8)
-![SQL](https://img.shields.io/badge/SQL-191520?style=for-the-badge&logo=postgresql&logoColor=B990E8)
-![TypeScript](https://img.shields.io/badge/TypeScript-191520?style=for-the-badge&logo=typescript&logoColor=B990E8)
-![React](https://img.shields.io/badge/React-191520?style=for-the-badge&logo=react&logoColor=B990E8)
-![Git](https://img.shields.io/badge/Git-191520?style=for-the-badge&logo=git&logoColor=B990E8)
-![Figma](https://img.shields.io/badge/Figma-191520?style=for-the-badge&logo=figma&logoColor=B990E8)
+<div align="center">
+
+`┌─ LANGUAGES & DATA ─────────────────────┐`
+
+![Python](https://img.shields.io/badge/PYTHON-17131e?style=flat-square&logo=python&logoColor=c6a5ee)
+![SQL](https://img.shields.io/badge/SQL-17131e?style=flat-square&logo=postgresql&logoColor=c6a5ee)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-17131e?style=flat-square&logo=typescript&logoColor=c6a5ee)
+
+`└─ BUILD & DESIGN ───────────────────────┘`
+
+![React](https://img.shields.io/badge/REACT-17131e?style=flat-square&logo=react&logoColor=c6a5ee)
+![Git](https://img.shields.io/badge/GIT-17131e?style=flat-square&logo=git&logoColor=c6a5ee)
+![Figma](https://img.shields.io/badge/FIGMA-17131e?style=flat-square&logo=figma&logoColor=c6a5ee)
+
+</div>
 
 <br/>
 
-### `05` &nbsp; BUILD LOG
+### `05 /` &nbsp; BUILD LOG
 
-A snapshot of public commits attributed to my GitHub account across the selected repositories, updated daily. This is a scoped activity report, not GitHub's overall contribution count.
+A daily snapshot of my public commits across the four selected repositories. The count covers these projects only.
 
 <!-- ACTIVITY:START -->
 **Public commits authored by @nicogouet5: 72 in the last 365 days** (through 2026-11-28 UTC).
@@ -124,9 +130,9 @@ _Generated 2026-11-28 03:15 UTC from GitHub's public commits API._
 
 `────────────────────────────────────────────`
 
-**ALWAYS BUILDING &nbsp; / &nbsp; ALWAYS LEARNING**
+`> CURIOUS BY DEFAULT_`
 
-<sub>Designed around curiosity, clarity and useful work.</sub>
+<sub>Learning in public. Building with purpose.</sub>
 
 </div>
 <!-- Banner: original terminal-inspired interpretation; original Seraphim reference unavailable. -->
