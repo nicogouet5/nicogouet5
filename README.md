@@ -136,7 +136,7 @@ I work with different **LLMs and agent harnesses**, including GPT, Claude, Gemin
 A daily snapshot of my public commits across the four selected repositories. The count covers these projects only.
 
 <!-- ACTIVITY:START -->
-**Public commits authored by @nicogouet5: 72 in the last 365 days** (through 2026-12-02 UTC).
+**Public commits authored by @nicogouet5: 72 in the last 365 days** (through 2026-12-03 UTC).
 
 | Repository | Public commits |
 |---|---:|
@@ -145,7 +145,7 @@ A daily snapshot of my public commits across the four selected repositories. The
 | [Color-Play](https://github.com/nicogouet5/Color-Play) | 18 |
 | [Agyx-Site-](https://github.com/nicogouet5/Agyx-Site-) | 28 |
 
-_Generated 2026-12-02 05:55 UTC from GitHub's public commits API._
+_Generated 2026-12-03 10:22 UTC from GitHub's public commits API._
 <!-- ACTIVITY:END -->
 
 <br/>
